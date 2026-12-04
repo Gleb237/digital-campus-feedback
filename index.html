@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Digital Campus — учебный сайт цифрового сервиса университета">
+    <title>Digital Campus — Главная</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+<header class="header">
+    <div class="container nav">
+        <a class="brand" href="index.html">
+            <img src="images/logo.svg" alt="Логотип Digital Campus">
+            <span>Digital Campus</span>
+        </a>
+        <button class="menu-button" id="menuButton" type="button">Меню</button>
+        <nav class="menu" id="menu">
+            <a class="active" href="index.html">Главная</a>
+            <a href="about.html">О проекте</a>
+            <a href="contacts.html">Обратная связь</a>
+        </nav>
+        <button class="theme-button" id="themeButton" type="button">Тема</button>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container hero-grid">
+            <div>
+                <p class="eyebrow">Учебный цифровой сервис</p>
+                <h1>Digital Campus</h1>
+                <p>Небольшой сайт для студентов: новости сервиса, информация о проекте и форма обратной связи.</p>
+                <a class="button" href="contacts.html">Оставить обращение</a>
+            </div>
+            <img class="hero-image" src="images/campus.svg" alt="Иллюстрация цифрового кампуса">
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2>Возможности сайта</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Информация</h3>
+                    <p>Краткое описание цифрового сервиса и его назначения.</p>
+                </article>
+                <article class="card">
+                    <h3>Обратная связь</h3>
+                    <p>Форма с проверкой имени, email, темы и сообщения.</p>
+                </article>
+                <article class="card">
+                    <h3>Адаптивность</h3>
+                    <p>Страницы удобно открываются на компьютере и смартфоне.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2>Последние обновления</h2>
+            <p class="lead">Добавлены тёмная тема, мобильное меню и проверка формы обратной связи.</p>
+        </div>
+    </section>
+
+    <section class="section soft">
+        <div class="container info-block">
+            <div>
+                <h2>Сайт работает без сервера</h2>
+                <p>Проект состоит из обычных HTML, CSS и JavaScript-файлов, поэтому его можно разместить через GitHub Pages.</p>
+            </div>
+            <a class="button secondary" href="about.html">Подробнее</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">Digital Campus · Учебный проект по веб-дизайну</div>
+</footer>
+</body>
+</html>
